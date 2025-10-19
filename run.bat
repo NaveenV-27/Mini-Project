@@ -1,0 +1,2 @@
+py Malware.py
+pause
